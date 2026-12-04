@@ -3,7 +3,7 @@
  <row id="101" trl="N">
   <value column="Name" original="Attachment">Pièce jointe</value>
   <value column="PrintName" original="Attachment">Pièce jointe</value>
-  <value column="Description" original="Attachment for the document">Pièce jointe de l'enregistrement</value>
+  <value column="Description" original="Attachment for the document">Pièce Jointe de l'enregistrement</value>
   <value column="Help" original="Attachment can be of any document/file type and can be attached to any record in the system.">Une pièce jointe est un fichier qui peut être attaché à un enregistrement</value>
   <value column="Placeholder" original=""/>
   <value column="PO_Description" original=""/>
